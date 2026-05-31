@@ -1,0 +1,2 @@
+-keep class com.iptv.app.** { *; }
+-keep class okhttp3.** { *; }

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OFS IPTV</string>
+    <string name="hint_url">Sunucu URL (http://sunucu.com:8080)</string>
+    <string name="hint_username">Kullanıcı Adı</string>
+    <string name="hint_password">Şifre</string>
+    <string name="btn_connect">Bağlan</string>
+    <string name="error_fields">Tüm alanları doldurun</string>
+    <string name="error_connection">Bağlantı başarısız. Bilgileri kontrol edin.</string>
+    <string name="loading">Yükleniyor...</string>
+    <string name="search_hint">Ara...</string>
+    <string name="copied">URL kopyalandı</string>
+    <string name="vlc_not_found">Oynatıcı bulunamadı. URL kopyalandı.</string>
+</resources>

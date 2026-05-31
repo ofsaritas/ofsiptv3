@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="PlayerDialog" parent="Theme.MaterialComponents.Dialog">
+        <item name="colorSurface">#1A1A2E</item>
+        <item name="colorOnSurface">#EAEAEA</item>
+        <item name="colorPrimary">#E94560</item>
+        <item name="colorSecondary">#0F3460</item>
+        <item name="android:textColorPrimary">#EAEAEA</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:windowMinWidthMajor">70%</item>
+        <item name="android:windowMinWidthMinor">80%</item>
+    </style>
+</resources>
